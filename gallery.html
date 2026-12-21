@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c30">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com data:; media-src 'self' blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="description" content="A gallery of cozy Christmas scenes, winter lights, and little seasonal details.">
+  <title>Winter Gallery — Evergreen &amp; Ember</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body data-page="gallery">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- The header and navigation are shared across the site. -->
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Evergreen and Ember home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>evergreen <i>&amp;</i> ember</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-icon" aria-hidden="true">☰</span>
+        <span class="sr-only">Open navigation</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- A short introduction to the photo collection. -->
+    <section class="page-hero page-hero-gallery">
+      <div class="shell page-hero-content">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Little things, lovely light</p>
+        <h1>Winter, in<br><em>good company.</em></h1>
+        <p>A collection of scenes to make you want to linger a little longer.</p>
+      </div>
+    </section>
+
+    <!-- Each image button opens the larger photo preview below. -->
+    <section class="section shell">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">The season, as it feels</p>
+          <h2>Keep a little <em>wonder.</em></h2>
+        </div>
+        <p class="heading-note">Select a photograph to bring it<br>closer. Use the arrow keys to browse.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <button class="gallery-item gallery-item-tall" type="button" data-lightbox="0" aria-label="Open photo: Evergreen branches and winter berries">
+          <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&amp;fit=crop&amp;w=1000&amp;q=82" alt="Evergreen branches and winter berries in soft light" loading="lazy">
+          <span>01 <i>Evergreen detail</i></span>
+        </button>
+        <button class="gallery-item" type="button" data-lightbox="1" aria-label="Open photo: A cozy winter gathering">
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="Warm festive table set for a winter gathering" loading="lazy">
+          <span>02 <i>Gather close</i></span>
+        </button>
+        <button class="gallery-item" type="button" data-lightbox="2" aria-label="Open photo: A snowy winter forest">
+          <img src="https://images.unsplash.com/photo-1418985991508-e47386d96a71?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="Snow resting on evergreen trees" loading="lazy">
+          <span>03 <i>Out in the quiet</i></span>
+        </button>
+        <button class="gallery-item" type="button" data-lightbox="3" aria-label="Open photo: Christmas lights at dusk">
+          <img src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="Twinkling Christmas lights in the evening" loading="lazy">
+          <span>04 <i>Evening sparkle</i></span>
+        </button>
+        <button class="gallery-item gallery-item-wide" type="button" data-lightbox="4" aria-label="Open photo: Festive greenery and seasonal details">
+          <img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&amp;fit=crop&amp;w=1200&amp;q=82" alt="A simple arrangement of evergreen branches" loading="lazy">
+          <span>05 <i>Small, thoughtful details</i></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- JavaScript fills this dialog with the selected image. -->
+    <dialog class="lightbox" aria-label="Image preview">
+      <button class="lightbox-close" type="button" aria-label="Close image preview">×</button>
+      <button class="lightbox-prev" type="button" aria-label="Previous image">‹</button>
+      <figure>
+        <img class="lightbox-image" alt="">
+        <figcaption class="lightbox-caption"></figcaption>
+      </figure>
+      <button class="lightbox-next" type="button" aria-label="Next image">›</button>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-mount"></div>
+  </footer>
+</body>
+</html>
