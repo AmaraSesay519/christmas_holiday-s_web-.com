@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c30">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com data:; media-src 'self' blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="description" content="Thoughtful holiday stories and gentle ideas for making the season your own.">
+  <title>Seasonal Notes — Evergreen &amp; Ember</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body data-page="blog">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- The top navigation is shared with the other pages. -->
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Evergreen and Ember home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>evergreen <i>&amp;</i> ember</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-icon" aria-hidden="true">☰</span>
+        <span class="sr-only">Open navigation</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- A short introduction to the seasonal articles. -->
+    <section class="page-hero page-hero-blog">
+      <div class="shell page-hero-content">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Notes from the season</p>
+        <h1>Stories worth<br><em>slowing down for.</em></h1>
+        <p>Little reflections and practical ideas for a more meaningful holiday.</p>
+      </div>
+    </section>
+
+    <!-- These buttons open the full article text in the dialog below. -->
+    <section class="section shell">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A few words to keep</p>
+          <h2>Read, rest, <em>repeat.</em></h2>
+        </div>
+      </div>
+
+      <div class="blog-grid">
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&amp;fit=crop&amp;w=1000&amp;q=82" alt="Evergreen and winter berries in soft light" loading="lazy">
+          <div class="blog-card-copy">
+            <small>GENTLE REMINDERS · 4 MIN READ</small>
+            <h3>Let the small things be enough</h3>
+            <p>The holidays can get loud. Here are a few ways to make space for the quiet moments that leave the biggest mark.</p>
+            <button class="text-link article-open" type="button" data-article="small-things">
+              Read the story <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&amp;fit=crop&amp;w=1000&amp;q=82" alt="A thoughtfully set festive table" loading="lazy">
+          <div class="blog-card-copy">
+            <small>GATHERING · 3 MIN READ</small>
+            <h3>A table that says “come as you are”</h3>
+            <p>Forget matching plates. A welcoming table is made from the little touches that help everyone feel at home.</p>
+            <button class="text-link article-open" type="button" data-article="welcoming-table">
+              Read the story <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="blog-card">
+          <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&amp;fit=crop&amp;w=1000&amp;q=82" alt="Holiday treats ready to share" loading="lazy">
+          <div class="blog-card-copy">
+            <small>IN THE KITCHEN · 5 MIN READ</small>
+            <h3>The sweetest part is sharing</h3>
+            <p>Make-ahead treats and a low-pressure plan for turning an ordinary afternoon into a cookie-making tradition.</p>
+            <button class="text-link article-open" type="button" data-article="sharing-sweets">
+              Read the story <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- script.js adds the selected story to this dialog. -->
+    <dialog class="article-dialog">
+      <button class="article-close" type="button" aria-label="Close article">×</button>
+      <p class="eyebrow" data-article-kicker></p>
+      <h2 data-article-title></h2>
+      <div class="article-body" data-article-body></div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-mount"></div>
+  </footer>
+</body>
+</html>
