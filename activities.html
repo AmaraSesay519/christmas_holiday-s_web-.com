@@ -1,19 +1,123 @@
 <!doctype html>
-<html lang="en"><head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#123c30">
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c30">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com data:; media-src 'self' blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="description" content="Easy, joyful Christmas activities for a cozy afternoon or a festive get-together.">
-  <title>Festive Activities — Evergreen & Ember</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
-</head><body data-page="activities"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="shell header-inner">
-  <a class="brand" href="index.html" aria-label="Evergreen and Ember home"><span class="brand-mark" aria-hidden="true">✳</span><span>evergreen <i>&</i> ember</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="menu-icon" aria-hidden="true">☰</span><span class="sr-only">Open navigation</span></button><nav class="primary-nav" id="primary-nav" aria-label="Main navigation"></nav>
-</div></header><main id="main">
-  <section class="page-hero page-hero-activities"><div class="shell page-hero-content"><p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Make a little magic</p><h1>Good times,<br>made <em>together.</em></h1><p>Low-fuss ideas for making winter memories, one small moment at a time.</p></div></section>
-  <section class="section shell"><div class="section-heading"><div><p class="eyebrow">Pick your kind of cozy</p><h2>A little something<br>for <em>everyone.</em></h2></div><p class="heading-note">Choose one, mix a few, or make up<br>your own. There’s no wrong way.</p></div><div class="activity-grid">
-    <article class="activity-card"><span class="activity-icon" aria-hidden="true">✂</span><span class="card-tag">MAKE</span><h3>Paper-star afternoon</h3><p>Fold leftover wrapping paper into simple stars. String them together for a handmade garland.</p><button class="button button-small activity-button" type="button" data-activity="Paper-star afternoon">Add to my plans <span aria-hidden="true">＋</span></button></article>
-    <article class="activity-card"><span class="activity-icon" aria-hidden="true">☕</span><span class="card-tag">GATHER</span><h3>Hot cocoa walk</h3><p>Fill a flask, wrap up warm, and take your favourite people on a sparkling evening stroll.</p><button class="button button-small activity-button" type="button" data-activity="Hot cocoa walk">Add to my plans <span aria-hidden="true">＋</span></button></article>
-    <article class="activity-card"><span class="activity-icon" aria-hidden="true">✉</span><span class="card-tag">CONNECT</span><h3>A note, just because</h3><p>Send a few handwritten cards to people you miss. A tiny hello can mean the world.</p><button class="button button-small activity-button" type="button" data-activity="A note, just because">Add to my plans <span aria-hidden="true">＋</span></button></article>
-    <article class="activity-card"><span class="activity-icon" aria-hidden="true">♧</span><span class="card-tag">OUTDOORS</span><h3>Evergreen treasure hunt</h3><p>Take a slow nature walk and collect fallen pinecones, leaves, and inspiration for the table.</p><button class="button button-small activity-button" type="button" data-activity="Evergreen treasure hunt">Add to my plans <span aria-hidden="true">＋</span></button></article>
-    <article class="activity-card"><span class="activity-icon" aria-hidden="true">♫</span><span class="card-tag">LISTEN</span><h3>Pass-the-song playlist</h3><p>Everyone adds one song to the evening soundtrack. No skips, and everyone gets a turn.</p><button class="button button-small activity-button" type="button" data-activity="Pass-the-song playlist">Add to my plans <span aria-hidden="true">＋</span></button></article>
-    <article class="activity-card"><span class="activity-icon" aria-hidden="true">♡</span><span class="card-tag">GIVE</span><h3>Warmth to share</h3><p>Gather gently used coats, pantry staples, or a few hours of your time for a local group.</p><button class="button button-small activity-button" type="button" data-activity="Warmth to share">Add to my plans <span aria-hidden="true">＋</span></button></article>
-  </div><p class="plans-note" data-plans aria-live="polite">Your plans will appear here as you add activities.</p></section>
-</main><footer class="site-footer"><div class="shell footer-mount"></div></footer></body></html>
+  <title>Festive Activities — Evergreen &amp; Ember</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body data-page="activities">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- The same header is used on every page. -->
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Evergreen and Ember home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>evergreen <i>&amp;</i> ember</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-icon" aria-hidden="true">☰</span>
+        <span class="sr-only">Open navigation</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- A short introduction explains what visitors can find on this page. -->
+    <section class="page-hero page-hero-activities">
+      <div class="shell page-hero-content">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Make a little magic</p>
+        <h1>Good times,<br>made <em>together.</em></h1>
+        <p>Low-fuss ideas for making winter memories, one small moment at a time.</p>
+      </div>
+    </section>
+
+    <!-- Each activity card can be added to or removed from the visitor's plan. -->
+    <section class="section shell">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Pick your kind of cozy</p>
+          <h2>A little something<br>for <em>everyone.</em></h2>
+        </div>
+        <p class="heading-note">Choose one, mix a few, or make up<br>your own. There’s no wrong way.</p>
+      </div>
+
+      <div class="activity-grid">
+        <article class="activity-card">
+          <span class="activity-icon" aria-hidden="true">✂</span>
+          <span class="card-tag">MAKE</span>
+          <h3>Paper-star afternoon</h3>
+          <p>Fold leftover wrapping paper into simple stars. String them together for a handmade garland.</p>
+          <button class="button button-small activity-button" type="button" data-activity="Paper-star afternoon">
+            Add to my plans <span aria-hidden="true">＋</span>
+          </button>
+        </article>
+
+        <article class="activity-card">
+          <span class="activity-icon" aria-hidden="true">☕</span>
+          <span class="card-tag">GATHER</span>
+          <h3>Hot cocoa walk</h3>
+          <p>Fill a flask, wrap up warm, and take your favourite people on a sparkling evening stroll.</p>
+          <button class="button button-small activity-button" type="button" data-activity="Hot cocoa walk">
+            Add to my plans <span aria-hidden="true">＋</span>
+          </button>
+        </article>
+
+        <article class="activity-card">
+          <span class="activity-icon" aria-hidden="true">✉</span>
+          <span class="card-tag">CONNECT</span>
+          <h3>A note, just because</h3>
+          <p>Send a few handwritten cards to people you miss. A tiny hello can mean the world.</p>
+          <button class="button button-small activity-button" type="button" data-activity="A note, just because">
+            Add to my plans <span aria-hidden="true">＋</span>
+          </button>
+        </article>
+
+        <article class="activity-card">
+          <span class="activity-icon" aria-hidden="true">♧</span>
+          <span class="card-tag">OUTDOORS</span>
+          <h3>Evergreen treasure hunt</h3>
+          <p>Take a slow nature walk and collect fallen pinecones, leaves, and inspiration for the table.</p>
+          <button class="button button-small activity-button" type="button" data-activity="Evergreen treasure hunt">
+            Add to my plans <span aria-hidden="true">＋</span>
+          </button>
+        </article>
+
+        <article class="activity-card">
+          <span class="activity-icon" aria-hidden="true">♫</span>
+          <span class="card-tag">LISTEN</span>
+          <h3>Pass-the-song playlist</h3>
+          <p>Everyone adds one song to the evening soundtrack. No skips, and everyone gets a turn.</p>
+          <button class="button button-small activity-button" type="button" data-activity="Pass-the-song playlist">
+            Add to my plans <span aria-hidden="true">＋</span>
+          </button>
+        </article>
+
+        <article class="activity-card">
+          <span class="activity-icon" aria-hidden="true">♡</span>
+          <span class="card-tag">GIVE</span>
+          <h3>Warmth to share</h3>
+          <p>Gather gently used coats, pantry staples, or a few hours of your time for a local group.</p>
+          <button class="button button-small activity-button" type="button" data-activity="Warmth to share">
+            Add to my plans <span aria-hidden="true">＋</span>
+          </button>
+        </article>
+      </div>
+
+      <p class="plans-note" data-plans aria-live="polite">Your plans will appear here as you add activities.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-mount"></div>
+  </footer>
+</body>
+</html>

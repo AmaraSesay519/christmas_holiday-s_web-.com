@@ -1,5 +1,9 @@
 "use strict";
 
+// The project uses one small JavaScript file for every page.
+// Each function below handles one area of the website so it is
+// easier to find, test, and change later.
+
 const pages = [
   ["home", "Home", "index.html"],
   ["about", "About", "about.html"],
@@ -14,6 +18,7 @@ const pages = [
 ];
 
 function buildSiteChrome() {
+  // Navigation and footer are added here instead of repeated on every page.
   const activePage = document.body.dataset.page;
   const nav = document.querySelector(".primary-nav");
   const footer = document.querySelector(".footer-mount");
@@ -82,6 +87,7 @@ function showToast(message) {
 }
 
 function setupMobileNavigation() {
+  // Open and close the menu on small screens.
   const toggle = document.querySelector(".menu-toggle");
   const nav = document.querySelector(".primary-nav");
   if (!toggle || !nav) return;
@@ -112,6 +118,7 @@ function setupMobileNavigation() {
 }
 
 function setupCountdown() {
+  // Find the next 25 December and refresh the four countdown numbers.
   const countdown = document.querySelector("[data-countdown]");
   if (!countdown) return;
   const fields = {
@@ -146,6 +153,7 @@ function setupCountdown() {
 }
 
 function setupActivityPlanner() {
+  // Let visitors keep a temporary list of the activities they choose.
   const buttons = document.querySelectorAll("[data-activity]");
   const output = document.querySelector("[data-plans]");
   if (!buttons.length || !output) return;
@@ -179,6 +187,7 @@ function setupActivityPlanner() {
 }
 
 function setupGallery() {
+  // The native dialog element provides the image preview window.
   const dialog = document.querySelector(".lightbox");
   if (!dialog) return;
   const items = [...document.querySelectorAll("[data-lightbox]")];
@@ -222,6 +231,7 @@ const melodies = {
 };
 
 function setupMusicPlayer() {
+  // Both melodies are made locally with Web Audio; no recordings are downloaded.
   const playButton = document.querySelector("[data-play]");
   if (!playButton) return;
   const selector = document.querySelector("#track-select");
@@ -324,6 +334,7 @@ function setupMusicPlayer() {
 }
 
 function setupEventFilters() {
+  // Filter the event cards by category, then show an empty-state message if needed.
   const filters = document.querySelectorAll("[data-filter]");
   const cards = document.querySelectorAll("[data-category]");
   const empty = document.querySelector("[data-empty-events]");
@@ -378,6 +389,7 @@ const articles = {
 };
 
 function setupBlogArticles() {
+  // Store each short article in JavaScript and open it in a native dialog.
   const dialog = document.querySelector(".article-dialog");
   if (!dialog) return;
   const title = dialog.querySelector("[data-article-title]");
@@ -408,6 +420,8 @@ function setupBlogArticles() {
 }
 
 function setupContactForm() {
+  // This example checks the form in the browser only.
+  // It does not send or store the visitor's personal information.
   const form = document.querySelector("[data-contact-form]");
   if (!form) return;
   const status = form.querySelector("[data-form-status]");
@@ -471,6 +485,7 @@ function setupContactForm() {
 }
 
 function setupFaq() {
+  // Opening one FAQ item closes the others for a cleaner reading experience.
   const items = document.querySelectorAll(".faq-item");
   items.forEach((item) => {
     item.addEventListener("toggle", () => {
@@ -483,6 +498,7 @@ function setupFaq() {
 }
 
 function setupScrollFeatures() {
+  // Add the back-to-top button and gently reveal sections as they enter view.
   const backToTop = document.createElement("button");
   backToTop.className = "back-to-top";
   backToTop.type = "button";

@@ -6,50 +6,148 @@
   <meta name="theme-color" content="#123c30">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com data:; media-src 'self' blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="description" content="A little place for Christmas traditions, cozy recipes, festive music and joyful moments.">
-  <title>Evergreen & Ember — Christmas, together</title>
+  <title>Evergreen &amp; Ember — Christmas, together</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
+
 <body data-page="home">
+  <!-- Keyboard users can skip the navigation and go straight to the page. -->
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="shell header-inner">
-    <a class="brand" href="index.html" aria-label="Evergreen and Ember home"><span class="brand-mark" aria-hidden="true">✳</span><span>evergreen <i>&</i> ember</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="menu-icon" aria-hidden="true">☰</span><span class="sr-only">Open navigation</span></button>
-    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"></nav>
-  </div></header>
+
+  <!-- The site-wide header gets its navigation links from script.js. -->
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Evergreen and Ember home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>evergreen <i>&amp;</i> ember</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-icon" aria-hidden="true">☰</span>
+        <span class="sr-only">Open navigation</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"></nav>
+    </div>
+  </header>
+
   <main id="main">
+    <!-- A welcoming first section with links to the main parts of the site. -->
     <section class="hero">
       <div class="hero-photo" role="img" aria-label="A festive Santa ornament nestled among evergreen branches"></div>
       <div class="shell hero-content">
         <p class="eyebrow"><span class="eyebrow-line"></span> A season made for sharing</p>
         <h1>Make room<br>for <em>wonder.</em></h1>
         <p class="hero-copy">A little inspiration for slower mornings, glowing evenings, and all the lovely moments in between.</p>
-        <div class="button-row"><a class="button button-light" href="activities.html">Find your festive</a><a class="text-link text-link-light" href="about.html">Our little story <span aria-hidden="true">↗</span></a></div>
+        <div class="button-row">
+          <a class="button button-light" href="activities.html">Find your festive</a>
+          <a class="text-link text-link-light" href="about.html">Our little story <span aria-hidden="true">↗</span></a>
+        </div>
         <div class="hero-footnote"><span class="tiny-star">✳</span> Gather close. Give generously. Celebrate gently.</div>
       </div>
       <div class="hero-side-note" aria-hidden="true">WINTER · 2026</div>
     </section>
+
+    <!-- script.js updates these four numbers once per second. -->
     <section class="countdown-strip" aria-label="Christmas countdown">
-      <div class="shell countdown-inner"><div><p class="eyebrow eyebrow-dark">The loveliest day is on its way</p><p class="countdown-label">Until Christmas</p></div><div class="countdown" data-countdown><div><strong data-days>—</strong><span>days</span></div><div><strong data-hours>—</strong><span>hours</span></div><div><strong data-minutes>—</strong><span>minutes</span></div><div><strong data-seconds>—</strong><span>seconds</span></div></div></div>
-    </section>
-    <section class="section shell intro-grid">
-      <div class="section-kicker"><span>01 / WELCOME</span><span class="kicker-rule"></span></div>
-      <div class="intro-copy"><p class="eyebrow">A softer kind of holiday</p><h2>Christmas feels better<br>when we <em>make it ours.</em></h2><p>Forget perfect. Keep the cinnamon, the familiar songs, the friends who feel like family. Evergreen & Ember is a gentle guide to the traditions and small joys that make this season yours.</p><a class="text-link" href="about.html">Get to know us <span aria-hidden="true">↗</span></a></div>
-      <div class="intro-image image-frame"><img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=960&q=82" alt="Evergreen branches and red berries arranged for the season" loading="lazy"><span class="image-caption">A little magic, made by hand</span></div>
-    </section>
-    <section class="section section-tint">
-      <div class="shell"><div class="section-heading"><div><p class="eyebrow">A few ways to celebrate</p><h2>Follow the <em>feeling.</em></h2></div><a class="text-link" href="activities.html">Explore all activities <span aria-hidden="true">↗</span></a></div>
-        <div class="feature-grid">
-          <a class="feature-card feature-card-large" href="recipes.html"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1100&q=82" alt="Freshly baked festive treats" loading="lazy"><span class="feature-number">01</span><span class="feature-copy"><small>THE SLOW AFTERNOON</small><strong>Something lovely<br>from the oven.</strong><span class="feature-arrow">↗</span></span></a>
-          <a class="feature-card" href="music.html"><img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=900&q=82" alt="A warm and inviting music room" loading="lazy"><span class="feature-number">02</span><span class="feature-copy"><small>THE SOUND OF DECEMBER</small><strong>Press play.<br>Stay a while.</strong><span class="feature-arrow">↗</span></span></a>
-          <a class="feature-card" href="gallery.html"><img src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=900&q=82" alt="Christmas lights glowing in the evening" loading="lazy"><span class="feature-number">03</span><span class="feature-copy"><small>THE LITTLE DETAILS</small><strong>Find a little<br>winter wonder.</strong><span class="feature-arrow">↗</span></span></a>
+      <div class="shell countdown-inner">
+        <div>
+          <p class="eyebrow eyebrow-dark">The loveliest day is on its way</p>
+          <p class="countdown-label">Until Christmas</p>
+        </div>
+        <div class="countdown" data-countdown>
+          <div><strong data-days>—</strong><span>days</span></div>
+          <div><strong data-hours>—</strong><span>hours</span></div>
+          <div><strong data-minutes>—</strong><span>minutes</span></div>
+          <div><strong data-seconds>—</strong><span>seconds</span></div>
         </div>
       </div>
     </section>
-    <section class="section shell quote-section"><span class="quote-mark" aria-hidden="true">“</span><blockquote>The best part of the season is having<br>somewhere warm to gather.</blockquote><p>A SMALL REMINDER FROM US TO YOU</p></section>
-    <section class="newsletter-band"><div class="shell newsletter-inner"><div><p class="eyebrow eyebrow-light">A note for the season</p><h2>Let the good things <em>find you.</em></h2></div><a class="button button-outline" href="contact.html">Say hello <span aria-hidden="true">↗</span></a></div></section>
+
+    <!-- A short introduction to the idea behind the website. -->
+    <section class="section shell intro-grid">
+      <div class="section-kicker">
+        <span>01 / WELCOME</span>
+        <span class="kicker-rule"></span>
+      </div>
+      <div class="intro-copy">
+        <p class="eyebrow">A softer kind of holiday</p>
+        <h2>Christmas feels better<br>when we <em>make it ours.</em></h2>
+        <p>Forget perfect. Keep the cinnamon, the familiar songs, the friends who feel like family. Evergreen &amp; Ember is a gentle guide to the traditions and small joys that make this season yours.</p>
+        <a class="text-link" href="about.html">Get to know us <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="intro-image image-frame">
+        <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&amp;fit=crop&amp;w=960&amp;q=82" alt="Evergreen branches and red berries arranged for the season" loading="lazy">
+        <span class="image-caption">A little magic, made by hand</span>
+      </div>
+    </section>
+
+    <!-- A few featured pages give visitors a quick way to explore. -->
+    <section class="section section-tint">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A few ways to celebrate</p>
+            <h2>Follow the <em>feeling.</em></h2>
+          </div>
+          <a class="text-link" href="activities.html">Explore all activities <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="feature-grid">
+          <a class="feature-card feature-card-large" href="recipes.html">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Freshly baked festive treats" loading="lazy">
+            <span class="feature-number">01</span>
+            <span class="feature-copy">
+              <small>THE SLOW AFTERNOON</small>
+              <strong>Something lovely<br>from the oven.</strong>
+              <span class="feature-arrow">↗</span>
+            </span>
+          </a>
+          <a class="feature-card" href="music.html">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="A warm and inviting music room" loading="lazy">
+            <span class="feature-number">02</span>
+            <span class="feature-copy">
+              <small>THE SOUND OF DECEMBER</small>
+              <strong>Press play.<br>Stay a while.</strong>
+              <span class="feature-arrow">↗</span>
+            </span>
+          </a>
+          <a class="feature-card" href="gallery.html">
+            <img src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="Christmas lights glowing in the evening" loading="lazy">
+            <span class="feature-number">03</span>
+            <span class="feature-copy">
+              <small>THE LITTLE DETAILS</small>
+              <strong>Find a little<br>winter wonder.</strong>
+              <span class="feature-arrow">↗</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- A final reminder before the contact link and site footer. -->
+    <section class="section shell quote-section">
+      <span class="quote-mark" aria-hidden="true">“</span>
+      <blockquote>The best part of the season is having<br>somewhere warm to gather.</blockquote>
+      <p>A SMALL REMINDER FROM US TO YOU</p>
+    </section>
+
+    <section class="newsletter-band">
+      <div class="shell newsletter-inner">
+        <div>
+          <p class="eyebrow eyebrow-light">A note for the season</p>
+          <h2>Let the good things <em>find you.</em></h2>
+        </div>
+        <a class="button button-outline" href="contact.html">Say hello <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><div class="shell footer-mount"></div></footer>
+
+  <!-- The shared footer links are added by script.js. -->
+  <footer class="site-footer">
+    <div class="shell footer-mount"></div>
+  </footer>
 </body>
 </html>
