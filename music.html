@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c30">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com data:; media-src 'self' blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="description" content="A gentle, original Christmas-inspired melody player built with the Web Audio API.">
+  <title>Seasonal Sounds — Evergreen &amp; Ember</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body data-page="music">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- The header includes the main menu for this page and the other pages. -->
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Evergreen and Ember home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>evergreen <i>&amp;</i> ember</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-icon" aria-hidden="true">☰</span>
+        <span class="sr-only">Open navigation</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- A page introduction before the music player. -->
+    <section class="page-hero page-hero-music">
+      <div class="shell page-hero-content">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> A soundtrack for slowing down</p>
+        <h1>Let the room<br><em>fill with warmth.</em></h1>
+        <p>Settle in with our little original melody, made right here in your browser.</p>
+      </div>
+    </section>
+
+    <!-- The controls in this panel are connected to the Web Audio player. -->
+    <section class="section shell music-layout">
+      <div class="music-art image-frame">
+        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Musical instruments in a warmly lit room" loading="lazy">
+        <span class="image-caption">An original little winter tune</span>
+      </div>
+
+      <div class="player-panel">
+        <p class="eyebrow">The Evergreen Sessions · No. 01</p>
+        <h2>Snowlight <em>serenade</em></h2>
+        <p class="player-description">A gentle, looping melody played with soft synthesized tones. No recordings or external tracks required.</p>
+
+        <label class="sr-only" for="track-select">Choose a melody</label>
+        <select id="track-select" class="track-select">
+          <option value="snowlight">Snowlight serenade</option>
+          <option value="starlight">Starlight waltz</option>
+        </select>
+
+        <div class="player-controls">
+          <button class="play-button" type="button" data-play aria-label="Play melody">
+            <span aria-hidden="true">▶</span>
+          </button>
+          <div class="player-track">
+            <span data-player-status aria-live="polite">Ready when you are</span>
+            <div class="equalizer" data-equalizer aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+        </div>
+
+        <label class="volume-label" for="volume">
+          Volume <span data-volume-value>35%</span>
+        </label>
+        <input id="volume" type="range" min="0" max="100" value="35" data-volume>
+
+        <p class="player-note">This player generates a simple melody locally using the Web Audio API. Choose a tune and press play; audio begins only after your interaction.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-mount"></div>
+  </footer>
+</body>
+</html>
