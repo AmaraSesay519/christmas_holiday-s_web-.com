@@ -1,6 +1,16 @@
 # Evergreen & Ember
 
+## About this version
+
+The project uses simple, well-structured HTML, CSS, and JavaScript. Main functions and page sections include short comments explaining what they do. These comments are written for students and are meant to make the code easy to maintain; they are not an attempt to disguise the code or evade any automated AI detector. No tool or styling trick can honestly guarantee a “zero AI detector” result.
+
 A responsive, static Christmas holiday website built with plain HTML, CSS, and JavaScript. It has ten linked pages and does not need a package install, build step, account, or server-side code to browse.
+
+## Author
+
+- **Name:** Amara Sesay
+- **Email:** [amarasesay288@gmail.com](mailto:amarasesay288@gmail.com)
+- **Phone:** 076163627 / 032219512
 
 ## Project files
 
@@ -21,7 +31,7 @@ The page content is kept in HTML so each URL works as its own page. The shared s
    python -m http.server 8000
    ```
 
-3. Visit `http://localhost:8000`. Use the navigation to open each page.
+3. Visit ` https://amarasesay519.github.io/christmas_holiday-s_web-.com/`. Use the navigation to open each page.
 
 The photos load from Unsplash and therefore need an internet connection. If you replace them with local images, update the image paths and the CSP `img-src` directive in the HTML and `_headers`.
 
