@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c30">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com data:; media-src 'self' blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="description" content="Browse a collection of seasonal event ideas and find a festive gathering near you.">
+  <title>Holiday Gatherings — Evergreen &amp; Ember</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body data-page="events">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- The shared header holds the page links and mobile menu button. -->
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Evergreen and Ember home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>evergreen <i>&amp;</i> ember</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-icon" aria-hidden="true">☰</span>
+        <span class="sr-only">Open navigation</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- A short introduction to the event ideas on this page. -->
+    <section class="page-hero page-hero-events">
+      <div class="shell page-hero-content">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Find your people</p>
+        <h1>Good things<br>are <em>happening.</em></h1>
+        <p>Ideas for gathering, wherever you are and whatever the weather.</p>
+      </div>
+    </section>
+
+    <!-- Visitors can show all ideas or filter by where they happen. -->
+    <section class="section shell">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Make a date of it</p>
+          <h2>Ways to <em>come together.</em></h2>
+        </div>
+        <p class="heading-note">These are event inspirations, not listings<br>for verified local events. Add your own!</p>
+      </div>
+
+      <div class="event-filters" role="group" aria-label="Filter event ideas">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All ideas</button>
+        <button class="filter-button" type="button" data-filter="outdoors" aria-pressed="false">Outdoors</button>
+        <button class="filter-button" type="button" data-filter="at-home" aria-pressed="false">At home</button>
+        <button class="filter-button" type="button" data-filter="community" aria-pressed="false">Community</button>
+      </div>
+
+      <div class="event-list" data-event-list>
+        <article class="event-card" data-category="community">
+          <div class="event-date">
+            <span>DEC</span>
+            <strong>06</strong>
+            <small>ANY YEAR</small>
+          </div>
+          <div class="event-info">
+            <span class="card-tag">COMMUNITY</span>
+            <h3>Neighbourhood lights stroll</h3>
+            <p>Pick a local route, invite a few neighbours, and wander together under the winter lights.</p>
+            <span class="event-meta">📍 Your neighbourhood &nbsp;·&nbsp; Early evening</span>
+          </div>
+          <a class="event-link" href="activities.html" aria-label="See walking activity ideas">↗</a>
+        </article>
+
+        <article class="event-card" data-category="at-home">
+          <div class="event-date">
+            <span>DEC</span>
+            <strong>13</strong>
+            <small>ANY YEAR</small>
+          </div>
+          <div class="event-info">
+            <span class="card-tag">AT HOME</span>
+            <h3>Cookie swap and cocoa</h3>
+            <p>Bring a batch to share, borrow a favourite mug, and leave with a few new treats.</p>
+            <span class="event-meta">📍 Around your kitchen table &nbsp;·&nbsp; Afternoon</span>
+          </div>
+          <a class="event-link" href="recipes.html" aria-label="Browse festive recipes">↗</a>
+        </article>
+
+        <article class="event-card" data-category="outdoors">
+          <div class="event-date">
+            <span>DEC</span>
+            <strong>20</strong>
+            <small>ANY YEAR</small>
+          </div>
+          <div class="event-info">
+            <span class="card-tag">OUTDOORS</span>
+            <h3>Winter nature wander</h3>
+            <p>Take a thermos and notice what’s growing, resting, and sparkling in your local green space.</p>
+            <span class="event-meta">📍 A park or trail near you &nbsp;·&nbsp; Late morning</span>
+          </div>
+          <a class="event-link" href="activities.html" aria-label="Explore outdoor activity ideas">↗</a>
+        </article>
+
+        <article class="event-card" data-category="community">
+          <div class="event-date">
+            <span>DEC</span>
+            <strong>24</strong>
+            <small>ANY YEAR</small>
+          </div>
+          <div class="event-info">
+            <span class="card-tag">COMMUNITY</span>
+            <h3>A little giving circle</h3>
+            <p>Gather to make care packages or support a local cause that matters to your group.</p>
+            <span class="event-meta">📍 A community space &nbsp;·&nbsp; Your chosen time</span>
+          </div>
+          <a class="event-link" href="contact.html" aria-label="Get in touch about gatherings">↗</a>
+        </article>
+      </div>
+
+      <p class="empty-state" data-empty-events hidden>No event ideas in this category just yet.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-mount"></div>
+  </footer>
+</body>
+</html>
